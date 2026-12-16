@@ -31,7 +31,7 @@
 
 @InProceedings{schroder26a,
   title = {A Large-Scale Study of Overtuning Mitigation Strategies in Hyperparameter Optimization},
-  author = {Schröder, Sietse and Zellmann, Zubin and Feurer, Matthias and Baratchi, Mitra and van Rijn, Jan N. and Bischl, Bernd},
+  author = {Schr\"oder, Sietse and Zellmann, Zubin and Feurer, Matthias and Baratchi, Mitra and van Rijn, Jan N. and Bischl, Bernd},
   pages = {34--78},
   section = {Methods Track},
   abstract = {Hyperparameter optimization aims to identify configurations that result in machine learning models that generalize well to unseen data, by repeatedly evaluating and selecting configurations using noisy validation estimates. When excessive optimization of these estimates leads the optimizer to select a configuration that performs worse on unseen data than an earlier incumbent, this is referred to as overtuning, a phenomenon observed widely across hyperparameter optimization benchmarks. Despite its practical relevance, there is little systematic evidence on how overtuning can be mitigated. To address this gap, we conduct a controlled benchmark of 11 overtuning mitigation strategies across 51 TabArena datasets, covering binary classification, multiclass classification, and regression. Our benchmark reveals three main findings. First, many strategies reduce overtuning but decrease final test performance, showing that overtuning mitigation must be evaluated jointly with generalization performance. Second, post-hoc ensembling consistently reduces overtuning while improving generalization. Third, mitigation is highly regime-dependent: small binary classification problems benefit most, and extensive resampling can further reduce overtuning when made feasible under a fixed budget, for example, through early stopping cross-validation. With these findings, we outline future directions for overtuning mitigation, highlighting overtuning-aware post-hoc ensembling, practical mechanisms for stronger resampling, and combinations of the two as the most promising approaches.},
@@ -39,7 +39,7 @@
 
 @InProceedings{gomez26a,
   title = {Evolutionary Architecture Search Through Grammar-Based Sequence Alignment},
-  author = {Gómez, Adri and Möller, Felix and McDonagh, Steven and Abella, Monica and Desco, Manuel and Crowley, Elliot J. and Klein, Aaron and Ericsson, Linus},
+  author = {G\'omez, Adri and M\"oller, Felix and McDonagh, Steven and Abella, Monica and Desco, Manuel and Crowley, Elliot J. and Klein, Aaron and Ericsson, Linus},
   pages = {79--109},
   section = {Methods Track},
   abstract = {Neural architecture search (NAS) in expressive search spaces is a computationally hard problem, but it also holds the potential to automatically discover completely novel and performant architectures. Effective recombination first requires establishing correspondence between related substructures in the parent architectures so that architectural components can be reused in new candidates. We formulate this correspondence as a grammar-constrained sequence-alignment problem and introduce two adaptations of the Smith-Waterman dynamic-programming framework. The resulting grammar-valid edit paths define an architecture distance and generate hybrid offspring from two parent models, supporting crossover based search, architectural loss-landscape analysis, and population-diversity tracking. We highlight how our method vastly improves computational complexity over previous work and enables us to efficiently compute shortest paths between architectures. When instantiating the crossover in evolutionary searches, we obtain competitive results relative to the evaluated baselines while enabling substantially richer analysis and control of the evolution. Future work can build upon this new tool, discovering novel components that can be used more broadly across neural architecture design, and broadening its applications beyond NAS. Our code can be found at: https://github.com/linusericsson/einsearch.},
@@ -57,7 +57,7 @@ important hyperparameters per dataset. We find that meta-features can reliably p
 
 @InProceedings{xia26a,
   title = {Synthesizing Feature Extractors: An Agentic Approach for Algorithm Selection},
-  author = {Xia, Hai and Ansótegui, Carlos and Szeider, Stefan},
+  author = {Xia, Hai and Ans\'otegui, Carlos and Szeider, Stefan},
   pages = {124--149},
   section = {Methods Track},
   abstract = {Algorithm selection for constraint satisfaction problems requires extracting
@@ -89,7 +89,7 @@ inspectable.},
 
 @InProceedings{fehring26a,
   title = {Dynamic Priors in {B}ayesian Optimization for Hyperparameter Optimization},
-  author = {Fehring, Lukas and Wever, Marcel and Spliethöver, Maximilian and Hennig, Leona and Wachsmuth, Henning and Lindauer, Marius},
+  author = {Fehring, Lukas and Wever, Marcel and Splieth\"over, Maximilian and Hennig, Leona and Wachsmuth, Henning and Lindauer, Marius},
   pages = {174--220},
   section = {Methods Track},
   abstract = {Bayesian optimization (BO) is a widely used approach to hyperparameter optimization (HPO). However, most existing HPO methods only incorporate expert knowledge during initialization, limiting practitioners' ability to influence the optimization process as new insights emerge. This limits the applicability of BO in iterative machine learning development workflows.
@@ -108,7 +108,7 @@ In this work, we aim to close the gap of individual search space restrictions an
 
 @InProceedings{wunsch26a,
   title = {Transfer Learning of Robustness for Image Classification: An Experimental Study using Robustness Distributions},
-  author = {Wünsch, David P. and Bosman, Annelot Willemijn and Hoos, Holger H. and van Rijn, Jan N.},
+  author = {W\"unsch, David P. and Bosman, Annelot Willemijn and Hoos, Holger H. and van Rijn, Jan N.},
   pages = {243--271},
   section = {Methods Track},
   abstract = {Neural networks are vulnerable to slight alterations to otherwise correctly classified inputs, potentially leading to incorrect predictions. 
@@ -188,7 +188,7 @@ control are reported in §4.},
 
 @InProceedings{thalebombien26a,
   title = {BBOmix: A Tabular Benchmark for Hyperparameter Optimization in Unsupervised Biological Representation Learning},
-  author = {Thale-Bombien, Luca and Ewald, Jan and König, Ralf and Klein, Aaron},
+  author = {Thale-Bombien, Luca and Ewald, Jan and K\"onig, Ralf and Klein, Aaron},
   pages = {414--455},
   section = {ABCD Track},
   abstract = {The rapid advancement of high-throughput sequencing has led to large, high-dimensional omics datasets. Deep unsupervised learning architectures, particularly Autoencoders (AEs), are increasingly used for dimensionality reduction and representation learning in this domain. However, AEs are highly sensitive to architectural choices and hyperparameters, and unsupervised optimization typically relies on reconstruction loss, which may be a poor proxy for downstream utility. Exhaustive hyperparameter optimization (HPO) is computationally expensive, leading researchers to frequently rely on suboptimal default configurations. To democratize access to large-scale unsupervised HPO research, we introduce BBOmix, the first open-source tabular benchmark for unsupervised representation learning on real-world biological data. Our benchmark includes 105,000 evaluations across four autoencoder architectures and seven multi-omics modalities from the TCGA and SCHC datasets. We quantify the correlation between reconstruction loss and downstream task performance and provide an extensive evaluation of state-of-the-art single-fidelity, multi-fidelity, and transfer learning HPO methods, establishing a rigorous baseline for future research in unsupervised biological representation learning.},
@@ -204,7 +204,7 @@ control are reported in §4.},
 
 @InProceedings{plonska26a,
   title = {{MLJAR} {AutoML}: Transparent and Fairness-Aware {AutoML} for Tabular Data with Automatic Documentation},
-  author = {Płońska, Aleksandra and Płoński, Piotr},
+  author = {P\lo\'nska, Aleksandra and P\lo\'nski, Piotr},
   pages = {479--494},
   section = {ABCD Track},
   abstract = {We present MLJAR AutoML, an open-source system for supervised learning on tabular data. It automates preprocessing, model training, hyperparameter tuning, feature engineering, ensembling, stacking, model explanation, fairness-aware model selection, and experiment persistence. Unlike systems that optimize primarily for predictive performance, MLJAR AutoML treats documentation, interpretability, and reproducibility as first-class outputs: each run produces human-readable reports with metrics, plots, explanations, fairness summaries, and reusable artifacts. We describe the system architecture, search procedure, documentation layer, and fairness-aware training interface. We also summarize external scientific adoption across healthcare, drug discovery, manufacturing, NLP, cybersecurity, and physics, and report a pilot evaluation on representative classification and regression tasks.},
@@ -236,7 +236,7 @@ control are reported in §4.},
 
 @InProceedings{woznica26a,
   title = {Equally Good, Yet Different: Benchmarking Rashomon sets in {AutoML} packages},
-  author = {Woźnica, Katarzyna and Rogalska, Katarzyna and Sieńko, Zuzanna and Cavus, Mustafa},
+  author = {Wo\'znica, Katarzyna and Rogalska, Katarzyna and Sieńko, Zuzanna and Cavus, Mustafa},
   pages = {557--584},
   section = {ABCD Track},
   abstract = {The Rashomon effect describes the existence of multiple near-optimal models that achieve comparable performance while offering fundamentally different explanations. This creates a critical vulnerability in AutoML: x-hacking, the selective post-hoc choice of a model based on its explanation rather than predictive merit. No existing AutoML framework exposes this risk. We introduce ARSA ML, an open-source Python framework that quantifies Rashomon set structure and predictive multiplicity within AutoML pipelines. Using ARSA ML, we benchmark AutoGluon and H2O across 28 binary classification datasets, and conduct a post-hoc x-hacking analysis revealing a consistent structural asymmetry: AutoGluon produces larger, diverse sets with stable explanations, while H2O generates compact sets with markedly higher prediction divergence and explanation instability — making H2O users considerably more exposed to x-hacking. This gap persists across all evaluated metrics and epsilon thresholds, pointing to a fundamental difference in each framework's model-building strategy. ARSA ML is available at https://pypi.org/project/arsa-ml/.},
@@ -244,7 +244,7 @@ control are reported in §4.},
 
 @InProceedings{krishnakumar26a,
   title = {whittle: A Library for Sub-Network Extraction from Large Language Models},
-  author = {Krishnakumar, Arjun and Sukthanker, Rhea Sanjay and Mahadik, Hannan Javed and Kadlecová, Gabriela and Moroshan, Vladyslav and Carstensen, Timur and Hutter, Frank and Klein, Aaron},
+  author = {Krishnakumar, Arjun and Sukthanker, Rhea Sanjay and Mahadik, Hannan Javed and Kadlecov\'a, Gabriela and Moroshan, Vladyslav and Carstensen, Timur and Hutter, Frank and Klein, Aaron},
   pages = {585--629},
   section = {ABCD Track},
   abstract = {We introduce whittle, an open-source library for extracting structured sub-networks from pretrained model checkpoints, providing a principled approach to initializing small language models and to model compression. Among its components, whittle exposes a sub-network extraction API alongside pretraining and knowledge-distillation pipelines, and is designed so that the extraction primitive can be driven by external search procedures over arbitrary user-defined sub-network search spaces. Using  whittle, we identify sub-networks of Pythia-6.9B and Pythia-12B that match the validation perplexity of comparable Pythia baselines while requiring up to 5.16 and 1.26 fewer floating point operations at 10B and 100B tokens, respectively. We further demonstrate the generality of the extraction API on Qwen3-8B, where the same primitive supports three external search methods: random search, evolutionary search, and Bayesian optimization with the Tree-structured Parzen Estimator. We release the code of whittle at https://github.com/whittle-org/whittle, and the code for the experiments at https://github.com/whittle-org/whittle-paper.},
@@ -260,7 +260,7 @@ control are reported in §4.},
 
 @InProceedings{zimmermann26a,
   title = {NATS-Bench-MCU: A Tabular Hardware Benchmark for Neural Architecture Search on Microcontrollers},
-  author = {Zimmermann, Sebastian and Groh, René and Kist, Andreas M},
+  author = {Zimmermann, Sebastian and Groh, Ren\'e and Kist, Andreas M},
   pages = {650--664},
   section = {ABCD Track},
   abstract = {Hardware-aware neural architecture search has gained a lot of attention in recent years. Existing tabular NAS benchmarks have enabled reproducible algorithm development at low computational cost, and hardware-aware extensions have added latency and energy measurements for several edge-class platforms. However, microcontroller-class devices remain largely absent from these resources, despite being among the most constrained and practically relevant deployment regimes for Edge AI.
