@@ -1,0 +1,273 @@
+@Proceedings{pmlr-v358,
+  booktitle = {Proceedings of the Fifth International Conference on Automated Machine Learning},
+  name = {Fifth International Conference on Automated Machine Learning},
+  shortname = {AutoML},
+  year = {2026},
+  editor = {Wang, Atlas and Raponi, Elena and Kotthoff, Lars},
+  volume = {358},
+  start = {2026-09-29},
+  end = {2026-10-01},
+  address = {Ljubljana, Slovenia},
+  conference_url = {https://2026.automl.cc/},
+  conference_number = {5},
+  sections = {Methods Track|ABCD Track}
+}
+
+@InProceedings{lee26a,
+  title = {{FS-DCM}: Frequency-Separated Dual-Context Modeling with Dynamic Local Volatility Weighting for Time-Series {AutoML}},
+  author = {Lee, Jonghyun and Kim, Moonsu},
+  pages = {1--21},
+  section = {Methods Track},
+  abstract = {Automated machine learning (AutoML) puts strong time-series forecasters within reach without manual model tuning, but it typically fits one model to the entire history of a series. When a series changes behaviour over time — under demand shocks, policy changes, or seasonal breaks — this single-context view lets the long, stable past outweigh the recent dynamics that drive the next values. We call the resulting blind spot Information Lag. We introduce FS-DCM (Frequency-Separated Dual-Context Modeling), a wrapper that leaves the AutoML backend untouched and reshapes its inputs instead. A Fourier low-pass filter separates each series into a smooth low-frequency component, learned by one model from the whole history, and a high-frequency residual, learned by a second model from only the most recent observations. The two predictions are recombined with a closed-form weight that minimises error variance and accounts for the correlation between the branches' mistakes. When simple diagnostic tests indicate that a series does not fit these assumptions, a safeguard falls back to the original AutoML forecast, keeping the method's usable range explicit rather than hidden. Across four Monash benchmarks with AutoGluon-TimeSeries, FS-DCM lowers the mean absolute scaled error (MASE) by 31.1% on weekly electricity data (4.660 to 3.213; 95% CI [-1.556, -1.338]; series-level win rate 75.4%). On quarterly series, where the diagnostics correctly flag the data as out of scope, the safeguard reverts 87-94% of runs to the baseline, and a gated variant that additionally validates the composed forecast per series keeps both quarterly benchmarks at baseline parity (within 1%). Weather depends on the backend: a 16.6% gain under a weaker scikit-learn model versus little change under an already-strong AutoGluon baseline. Training fits two models per series (2x cost); inference adds under 2% overhead.},
+}
+
+@InProceedings{szeider26a,
+  title = {Algorithm Selection with Zero Domain Knowledge via Text Embeddings},
+  author = {Szeider, Stefan},
+  pages = {22--33},
+  section = {Methods Track},
+  abstract = {We propose a feature-free approach to algorithm selection: instead of hand-crafted instance features, we use pretrained text embeddings. Our method, ZeroFolio, proceeds in three steps. First, it reads the raw instance file as plain text. Second, it embeds it with a pretrained embedding model. Third, it selects an algorithm via weighted k-nearest neighbors. The key to our approach is the fact that pretrained embeddings can distinguish problem instances without any domain knowledge or task-specific training. Hence, we can apply the same three-step pipeline (serialize, embed, select) across any problem domain with text-based instance formats. We evaluate our approach on 11 ASlib scenarios spanning 7 domains (SAT, MaxSAT, QBF, ASP, CSP, MIP, and graph problems). Our experiments show that this approach outperforms a random forest trained on hand-crafted features in 9 of 11 scenarios, robustly across serialization seeds (every seed, not just a favorable one) and often by a substantial margin; it still wins 8 of 11 against a per-scenario-tuned random forest. On the three scenarios with published AutoFolio results from the 2015 ASlib competition, ZeroFolio comes within a small margin of AutoFolio without any per-scenario configuration tuning. Our ablation study shows that inverse-distance weighting, line shuffling, and Manhattan distance are the key design choices, and we analyze the sensitivity of the selector to the serialization seed. On SAT12-ALL, where both selectors are competitive, combining embeddings with hand-crafted features via soft voting yields a further improvement.},
+}
+
+@InProceedings{schroder26a,
+  title = {A Large-Scale Study of Overtuning Mitigation Strategies in Hyperparameter Optimization},
+  author = {Schröder, Sietse and Zellmann, Zubin and Feurer, Matthias and Baratchi, Mitra and van Rijn, Jan N. and Bischl, Bernd},
+  pages = {34--78},
+  section = {Methods Track},
+  abstract = {Hyperparameter optimization aims to identify configurations that result in machine learning models that generalize well to unseen data, by repeatedly evaluating and selecting configurations using noisy validation estimates. When excessive optimization of these estimates leads the optimizer to select a configuration that performs worse on unseen data than an earlier incumbent, this is referred to as overtuning, a phenomenon observed widely across hyperparameter optimization benchmarks. Despite its practical relevance, there is little systematic evidence on how overtuning can be mitigated. To address this gap, we conduct a controlled benchmark of 11 overtuning mitigation strategies across 51 TabArena datasets, covering binary classification, multiclass classification, and regression. Our benchmark reveals three main findings. First, many strategies reduce overtuning but decrease final test performance, showing that overtuning mitigation must be evaluated jointly with generalization performance. Second, post-hoc ensembling consistently reduces overtuning while improving generalization. Third, mitigation is highly regime-dependent: small binary classification problems benefit most, and extensive resampling can further reduce overtuning when made feasible under a fixed budget, for example, through early stopping cross-validation. With these findings, we outline future directions for overtuning mitigation, highlighting overtuning-aware post-hoc ensembling, practical mechanisms for stronger resampling, and combinations of the two as the most promising approaches.},
+}
+
+@InProceedings{gomez26a,
+  title = {Evolutionary Architecture Search Through Grammar-Based Sequence Alignment},
+  author = {Gómez, Adri and Möller, Felix and McDonagh, Steven and Abella, Monica and Desco, Manuel and Crowley, Elliot J. and Klein, Aaron and Ericsson, Linus},
+  pages = {79--109},
+  section = {Methods Track},
+  abstract = {Neural architecture search (NAS) in expressive search spaces is a computationally hard problem, but it also holds the potential to automatically discover completely novel and performant architectures. Effective recombination first requires establishing correspondence between related substructures in the parent architectures so that architectural components can be reused in new candidates. We formulate this correspondence as a grammar-constrained sequence-alignment problem and introduce two adaptations of the Smith-Waterman dynamic-programming framework. The resulting grammar-valid edit paths define an architecture distance and generate hybrid offspring from two parent models, supporting crossover based search, architectural loss-landscape analysis, and population-diversity tracking. We highlight how our method vastly improves computational complexity over previous work and enables us to efficiently compute shortest paths between architectures. When instantiating the crossover in evolutionary searches, we obtain competitive results relative to the evaluated baselines while enabling substantially richer analysis and control of the evolution. Future work can build upon this new tool, discovering novel components that can be used more broadly across neural architecture design, and broadening its applications beyond NAS. Our code can be found at: https://github.com/linusericsson/einsearch.},
+}
+
+@InProceedings{ksouri26a,
+  title = {Towards Predicting Hyperparameter Importance from Dataset Meta-Features},
+  author = {Ksouri, Maha and Theodorakopoulos, Daphne and Lindauer, Marius},
+  pages = {110--123},
+  section = {Methods Track},
+  abstract = {Hyperparameter optimization (HPO) is expensive, but not all hyperparameters matter equally across datasets. If we could predict which hyperparameters are important for a dataset before running any optimization trials, we could focus tuning effort on these and reduce HPO cost. We study whether dataset meta-features can be leveraged to predict the set of important hyperparameters, using fANOVA-based hyperparameter importance (HPI) estimates on HPO runs of the RealMLP model on TabArena and UCI benchmark datasets. We frame HPI
+prediction as regression, binary classification, and ranking tasks and evaluate end-to-end pipelines using feature selection, HPO, and nested cross-validation. For fair comparison, we propose Top-𝐾 set F1, a metric that measures how accurately a method identifies the 𝐾 most
+important hyperparameters per dataset. We find that meta-features can reliably predict HPI, and that regression and ranking substantially outperform independent binary classification, suggesting that modeling hyperparameters jointly and preserving their relative ordering improves reliability. In a validation experiment, we show that tuning only the top half of the hyperparameters yields performance comparable to, or even better than, tuning all of them. The code is available at https://github.com/LUH-AI/Towards_Predicting_Hyperparameter_Importance_from_Dataset_Meta-Features.},
+}
+
+@InProceedings{xia26a,
+  title = {Synthesizing Feature Extractors: An Agentic Approach for Algorithm Selection},
+  author = {Xia, Hai and Ansótegui, Carlos and Szeider, Stefan},
+  pages = {124--149},
+  section = {Methods Track},
+  abstract = {Algorithm selection for constraint satisfaction problems requires extracting
+features that capture problem structure. Manually designing feature extractors
+demands deep domain expertise and quickly becomes a bottleneck when
+new problem classes appear. We present an automated approach that uses Large
+Language Models (LLMs) in an agentic check--fix--verify loop to synthesize
+executable Python scripts that act as interpretable, problem-specific
+feature extractors. Given a high-level MiniZinc model and an instance, the LLM
+agent generates code that constructs a typed graph representation and
+computes structural properties such as graph density, variable clustering,
+and constraint tightness. We evaluate our approach on three combinatorial
+problems (vehicle routing, car sequencing, fixed-length error-correcting
+codes) with a portfolio of five state-of-the-art solvers. The synthesized
+extractors yield algorithm selectors that consistently outperform both
+expert-curated mzn2feat features (up to $5.2$ percentage points (pp)
+test-set accuracy on FLECC) and the best transformer-based trans2feat
+variants (by $6.2$ pp on FLECC and $5.4$ pp on CS), while remaining fully
+inspectable.},
+}
+
+@InProceedings{koshil26a,
+  title = {{TACTICL}: Task-Aware Compression of Tabular {ICL} Models},
+  author = {Koshil, Mykhailo and Feurer, Matthias and Eggensperger, Katharina},
+  pages = {150--173},
+  section = {Methods Track},
+  abstract = {The strong performance of foundation models for tabular tasks comes at substantial inference costs. Distilling models into task-specific architectures reduces model size and computational demands but also sacrifices in-context adaptability. Here we introduce TACTICL, an automated task-aware compression framework for tabular in-context learning models that jointly prunes transformer layers and replaces them with lightweight adapters trained on downstream tasks, thus blending in-context with in-weight learning. We study TACTICL on 47 benchmark datasets and show that we can substitute up to 85% of layers without substantial performance drop on a given downstream task. We further show that TACTICL maintains robustness to data shifts, leaving its in-context ability intact. Overall, TACTICL provides a robust framework for exploiting the depth-wise redundancy of tabular foundation models by combining task-specific adaptation and structured compression. We provide the code at: https://github.com/Hebog/tfm_compression},
+}
+
+@InProceedings{fehring26a,
+  title = {Dynamic Priors in Bayesian Optimization for Hyperparameter Optimization},
+  author = {Fehring, Lukas and Wever, Marcel and Spliethöver, Maximilian and Hennig, Leona and Wachsmuth, Henning and Lindauer, Marius},
+  pages = {174--220},
+  section = {Methods Track},
+  abstract = {Bayesian optimization (BO) is a widely used approach to hyperparameter optimization (HPO). However, most existing HPO methods only incorporate expert knowledge during initialization, limiting practitioners' ability to influence the optimization process as new insights emerge. This limits the applicability of BO in iterative machine learning development workflows.
+    We propose DynaBO, a BO framework that enables continuous user control of the optimization process. Over time, DynaBO leverages provided user priors by augmenting the acquisition function with decaying, prior-weighted preferences while preserving asymptotic convergence guarantees. To enhance robustness, we introduce a surrogate-model-based safeguard that detects and, possibly, rejects misleading priors. We prove theoretical results on near-certain convergence, robustness to deceptive priors, and accelerated convergence when informative priors are provided.
+    Extensive experiments across various HPO benchmarks show that DynaBO consistently outperforms state-of-the-art competitors across all benchmarks and for all prior kinds. Our results demonstrate that DynaBO enables reliable and efficient collaborative BO, bridging automated and manually controlled model development.},
+}
+
+@InProceedings{qin26a,
+  title = {ONNX-Net: Towards Universal Representations and Instant Performance Prediction for Neural Architectures},
+  author = {Qin, Shiwen and Auras, Alexander and Cohen, Shay B and Crowley, Elliot J. and Moeller, Michael and Ericsson, Linus and Lukasik, Jovita},
+  pages = {221--242},
+  section = {Methods Track},
+  abstract = {Neural architecture search (NAS) automates the design process of high-performing architectures, but remains bottlenecked by expensive performance evaluation. Most existing studies that achieve faster evaluation are mostly tied to cell-based search spaces and tailored graph encodings, limiting their flexibility and scalability when applied to more expressive search spaces. 
+In this work, we aim to close the gap of individual search space restrictions and search space dependent network representations. We present ONNX-Bench, a benchmark consisting of a collection of neural networks in a unified format based on the Open Neural Network Exchange (ONNX) format. ONNX-Bench includes all open-source NAS-bench-based neural networks, resulting in a total size of $650$k \{$architecture, accuracy$\}  pairs. Using this benchmark, we create a shared neural network representation, ONNX-Net, able to represent any neural architecture using natural language descriptions acting as an input to a performance predictor. This text-based encoding can accommodate arbitrary layer types, operation parameters, and heterogeneous topologies, enabling a single surrogate to generalise across all neural architectures rather than being confined to cell-based search spaces. Experiments show strong zero-shot performance across disparate search spaces using only a small amount of pretraining samples, enabling the unprecedented ability to evaluate any neural network architecture instantly. Our code is available at https://github.com/shiwenqin/ONNX-Net.},
+}
+
+@InProceedings{wunsch26a,
+  title = {Transfer Learning of Robustness for Image Classification: An Experimental Study using Robustness Distributions},
+  author = {Wünsch, David P. and Bosman, Annelot Willemijn and Hoos, Holger H. and van Rijn, Jan N.},
+  pages = {243--271},
+  section = {Methods Track},
+  abstract = {Neural networks are vulnerable to slight alterations to otherwise correctly classified inputs, potentially leading to incorrect predictions. 
+Methods to adversarially train a given network to improve its robustness against such perturbations have been developed, but they come at a high computational cost. 
+This paper investigates whether it is possible to transfer robustness from already existing adversarially trained source models and whether this is computationally beneficial. 
+We train models adversarially and conventionally from scratch on the MNIST and CIFAR datasets and analyse their robustness. 
+We perform transfer learning to fine-tune the source models to the target domain on EMNIST and CIFAR-100 using conventional retraining, and investigate the effectiveness of freezing various numbers of layers. 
+We then compare accuracy scores, robustness distributions and training times of the different models. 
+We find that robustness can be successfully transferred, retaining roughly two-thirds of the robustness. We also find that transfer learning is one to two orders of magnitude faster than adversarial training from scratch. 
+Additionally, we show that adversarial retraining further improves the robustness of neural networks on the target dataset, while almost completely preserving the accuracy of the source model. To the best of our knowledge, this study is the first to utilise robustness distributions to assess the extent to which robustness can be transfer-learned. Using robustness distributions, we can see that especially the adversarial retraining method yields neural networks that are robust on the target domain, at significantly reduced training time.},
+}
+
+@InProceedings{kocher26a,
+  title = {Efficient ensemble inference},
+  author = {Kocher, Nick and Paeßens, Janek and Jankovic, Anja and Hoos, Holger H.},
+  pages = {272--298},
+  section = {Methods Track},
+  abstract = {Ensembling improves predictive performance in AutoML systems but often leads to inefficient inference on CPUs, as most frameworks execute ensemble members sequentially while allocating all available CPU cores to each model.
+Since inference scales poorly beyond a few cores and ensemble members vary in running time, this wastes both time and energy.
+We address this by framing ensemble inference as a moldable task scheduling problem,
+where CPU core allocation and execution order for inference time and energy consumption
+are jointly optimised. Building on a two-stage allotment and scheduling framework, we introduce NSGA-P, a multi-objective allotment strategy based on NSGA-II as an analytical tool to understand the benefits of efficient ensemble inference using offline resource measurements. We evaluate our approach on 104 datasets from the AMLB benchmark suite. 
+NSGA-P outperforms the naïve maximum-cores baseline used by existing AutoML frameworks in over 96% of ensembles.
+NSGA-P allotments halve inference time on 8 cores and achieve up to a 74% reduction in both inference time and energy consumption on 64 cores. These results demonstrate that intelligent parallel resource allocation can substantially improve the efficiency of resource-aware AutoML systems.},
+}
+
+@InProceedings{tsialis26a,
+  title = {Large Language Models for Automated Cross-Domain Machine Learning Task Type Identification: A Benchmark Dataset and Evaluation},
+  author = {Tsialis, Petros and Limmer, Steffen and Rodemann, Tobias and Heckmann, Martin},
+  pages = {299--323},
+  section = {Methods Track},
+  abstract = {Machine learning task type identification is essential for constructing valid ML pipelines, yet in practice it is typically specified manually. We investigate whether large language models (LLMs) can infer both the data domain and the downstream prediction task directly from dataset-level information when only the target feature is provided by the user. Together with our LLM-based system we also release an annotated benchmark comprising 625 public tabular and time series datasets.  We evaluate the proposed approach in three settings: (i) tabular datasets in comparison with established AutoML heuristics, (ii) cross-domain evaluation across tabular and time series datasets, and (iii) a practical deployment scenario using smaller local models. The results show consistent advantages for LLM-based task type identification, with increasing difficulty in heterogeneous and resource-constrained settings. LLM-based approaches outperform AutoGluon in the tabular setting, reaching 0.98 F1 macro compared to 0.93. In the cross-domain setting, the best model achieves 0.90 F1 macro, while smaller locally deployable models reach 0.75, indicating a trade-off between deployment feasibility and accuracy.},
+}
+
+@InProceedings{rogers26a,
+  title = {Zero-Shot Bayesian Optimization with {TabPFN}: Competitive with State-of-the-Art without Per-Task Training},
+  author = {Rogers, Theodore and Ponnada, Srividya},
+  pages = {324--351},
+  section = {Methods Track},
+  abstract = {Bayesian hyperparameter optimization typically requires fitting a surrogate model to each
+new task, incurring per-task training cost that grows with the number of observations and
+limits deployment flexibility. We show that TabPFN v2 (Hollmann et al., 2025), a pretrained
+tabular foundation model never trained on Bayesian optimization data, can serve as a drop-in
+zero-shot BO surrogate, eliminating the per-task fitting step. On HPO-B v3-test (16 search
+spaces, 𝑛 = 430 matched cells, 50-trial budget), TabPFN-direct BO wins against 5 of 7 HPO-
+B baselines and ties the other 2 without any per-task training, matches DRE at half the
+evaluation budget (a 2× sample-efficiency advantage at budgets ≥ 25), and wins against the
+concurrent ZeroShotOpt (Meindl et al., 2025) on 13/16 HPO-B spaces at step 50 and 11/11
+YAHPO-Gym scenarios.
+
+The enabling mechanism is calibration. TabPFN’s predictive intervals achieve empirical
+coverage of 0.94–0.95 against the 95% target on both benchmarks, and calibrated uncertainty
+makes acquisition functions equivalent: EI, LogEI, and UCB variants produce optimization
+outcomes statistically equivalent to our UCB default under pre-specified paired equivalence
+tests, and a smaller cross-surrogate check on SMAC-GP is consistent with this pattern.
+The acquisition choice is therefore not a meaningful lever; practitioners can deploy any
+standard acquisition function without per-task selection, removing a tuning decision from
+the deployment pipeline. The full statistical protocol, effect sizes, and multiple-testing
+control are reported in §4.},
+}
+
+@InProceedings{artykbayev26a,
+  title = {{IBUS}: Overcoming Structural Biases in Hierarchical {NAS} with Iterative Bottom-Up Sampling},
+  author = {Artykbayev, Abay and Rapp, Martin and Staffler, Benedikt and Keuper, Margret},
+  pages = {352--382},
+  section = {Methods Track},
+  abstract = {Most search spaces for neural architecture search (NAS) rely on a fixed macro-structure limiting their expressiveness. Recent works utilize context-free grammars (CFGs) to design expressive hierarchical search spaces that contain multiple architecture families. However, we found that such search spaces underrepresent certain crucial architectural patterns, e.g., skip-connections, due to inherent structural biases. We propose a new search space with a novel iterative bottom-up sampling approach, IBUS, to resolve such structural biases. IBUS also naturally enables using parts of existing architectures, e.g., ResNets and ViTs, to sample hybrid architectures. Our experiments show that IBUS consistently outperforms the current state-of-the-art CFG-based search space on all evaluation tasks, with final accuracy increases of up to 13.7%. Our code is available as supplementary material and will be made public upon acceptance.},
+}
+
+@InProceedings{ibrahimli26a,
+  title = {From Tables to Runtime: Predicting Algorithm Runtime Distributions with {TabPFN}},
+  author = {Ibrahimli, Hagverdi and Eggensperger, Katharina and Adriaensen, Steven},
+  pages = {383--413},
+  section = {Methods Track},
+  abstract = {Predicting algorithm runtime distributions is fundamental to meta-algorithmics, supporting algorithm selection, configuration, and scheduling. Despite substantial progress in machine learning, classical tabular methods such as tree ensembles and Gaussian processes remain highly competitive for empirical runtime modeling, while specialized neural approaches for runtime distribution prediction have not clearly displaced them. Motivated by the recent success of in-context learning for tabular data, we investigate TabPFN, a pretrained tabular foundation model, for in-context prediction of full instance-specific runtime distributions. Across established SAT and AI planning benchmarks, TabPFN clearly outperforms classical tabular baselines and specialized neural distributional models across a broad range of predictive and calibration metrics. In particular, TabPFN excels in low-data regimes, often matching or exceeding the best competing methods with at least an order of magnitude fewer training examples, and frequently multiple orders of magnitude fewer. At the same time, we uncover an important limitation: on some benchmarks, larger contexts degrade predictive performance, revealing non-monotonic scaling behavior in this setting. Overall, our results establish TabPFN as a strong baseline for empirical runtime modeling and identify specialized in-context learning approaches as a promising direction for uncertainty-aware meta-algorithmics.},
+}
+
+@InProceedings{thalebombien26a,
+  title = {BBOmix: A Tabular Benchmark for Hyperparameter Optimization in Unsupervised Biological Representation Learning},
+  author = {Thale-Bombien, Luca and Ewald, Jan and König, Ralf and Klein, Aaron},
+  pages = {414--455},
+  section = {ABCD Track},
+  abstract = {The rapid advancement of high-throughput sequencing has led to large, high-dimensional omics datasets. Deep unsupervised learning architectures, particularly Autoencoders (AEs), are increasingly used for dimensionality reduction and representation learning in this domain. However, AEs are highly sensitive to architectural choices and hyperparameters, and unsupervised optimization typically relies on reconstruction loss, which may be a poor proxy for downstream utility. Exhaustive hyperparameter optimization (HPO) is computationally expensive, leading researchers to frequently rely on suboptimal default configurations. To democratize access to large-scale unsupervised HPO research, we introduce BBOmix, the first open-source tabular benchmark for unsupervised representation learning on real-world biological data. Our benchmark includes 105,000 evaluations across four autoencoder architectures and seven multi-omics modalities from the TCGA and SCHC datasets. We quantify the correlation between reconstruction loss and downstream task performance and provide an extensive evaluation of state-of-the-art single-fidelity, multi-fidelity, and transfer learning HPO methods, establishing a rigorous baseline for future research in unsupervised biological representation learning.},
+}
+
+@InProceedings{verma26a,
+  title = {{SAMLB}: A Streaming {AutoML} Benchmark},
+  author = {Verma, Nilesh and Bifet, Albert and Pfahringer, Bernhard and Bahri, Maroua},
+  pages = {456--478},
+  section = {ABCD Track},
+  abstract = {In recent years, streaming automated machine learning (AutoML) has become an active research field. Unfortunately, comparing streaming AutoML frameworks is challenging because they live in different software ecosystems, draw on different learner pools, and are evaluated under incompatible protocols. We introduce SAMLB (Streaming Automated Machine Learning Benchmark), an open-source and extensible benchmarking framework that follows best practices and removes the most common pitfalls when comparing streaming AutoML systems. SAMLB places streaming AutoML frameworks behind a single interface, uses a shared learner pool where framework designs allow it, and evaluates them under a common protocol on a curated suite of classification and regression streams. The benchmark uses public datasets and can be easily extended with other streaming AutoML frameworks. We use SAMLB to conduct a controlled comparison of current state-of-the-art streaming AutoML frameworks and analyse their performance across various tasks.},
+}
+
+@InProceedings{plonska26a,
+  title = {{MLJAR} {AutoML}: Transparent and Fairness-Aware {AutoML} for Tabular Data with Automatic Documentation},
+  author = {Płońska, Aleksandra and Płoński, Piotr},
+  pages = {479--494},
+  section = {ABCD Track},
+  abstract = {We present MLJAR AutoML, an open-source system for supervised learning on tabular data. It automates preprocessing, model training, hyperparameter tuning, feature engineering, ensembling, stacking, model explanation, fairness-aware model selection, and experiment persistence. Unlike systems that optimize primarily for predictive performance, MLJAR AutoML treats documentation, interpretability, and reproducibility as first-class outputs: each run produces human-readable reports with metrics, plots, explanations, fairness summaries, and reusable artifacts. We describe the system architecture, search procedure, documentation layer, and fairness-aware training interface. We also summarize external scientific adoption across healthcare, drug discovery, manufacturing, NLP, cybersecurity, and physics, and report a pilot evaluation on representative classification and regression tasks.},
+}
+
+@InProceedings{aach26a,
+  title = {{OpenGNS}: An Open Dataset of the Gradient Noise Scale across Vision, Language, and Diffusion Models},
+  author = {Aach, Marcel and Wang, Jiangtao and Kesselheim, Stefan and Lintermann, Andreas},
+  pages = {495--516},
+  section = {ABCD Track},
+  abstract = {The Gradient Noise Scale (GNS) metric measures the signal-to-noise ratio of gradients in stochastic gradient descent and, as shown by McCandlish et al. (2018), can be used to approximate the Critical Batch Size (CBS) during Neural Network (NN) training. Despite its appearance in technical reports of frontier models, no open dataset of GNS measurements across modern architectures exists, limiting systematic study of the metric. We close this gap by releasing OpenGNS, a dataset of more than 400 GNS measurement trajectories spanning three domains: Image classification with ResNets, autoregressive language modeling with Generative Pre-Trained Transformers (GPTs), and image synthesis with Diffusion Transformers (DiTs), covering models from 11M to 1B parameters trained under Maximal Update Parameterization (muP) with dense batch-size and learning-rate sweeps. Building on this dataset, we study how the GNS depends on hyperparameters, scale, and training progress, and how it relates to the CBS. We find that GNS behaves as a consistent "temperature of training", remaining stable across model sizes under muP at equivalent loss, and our results suggest task-dependent biases in its relation to the CBS: A tendency to overestimate the CBS for classification and to underestimate it for generative tasks, consistent in direction across common CBS definitions.},
+}
+
+@InProceedings{dallasta26a,
+  title = {Does Preprocessing Quality Matter for {AutoML?} A Case Study on Time Series Forecasting with Environmental Data},
+  author = {Dallasta, Guilherme Castro and van Rijn, Jan N. and De Carvalho, Andre Carlos Ponce de Leon Ferreira},
+  pages = {517--540},
+  section = {ABCD Track},
+  abstract = {Although AutoML forecasting pipelines assume that input time series are complete and statistically consistent, real-world environmental monitoring data are often affected by missing values, sensor artefacts, and heterogeneous temporal dynamics. This paper reports on a case study that investigates whether domain-aware preprocessing significantly affects downstream AutoML forecasting performance using dissolved oxygen series from river basin monitoring stations. In order to do so, we propose a hierarchical data cleaning pipeline with distinct preprocessing operations. The proposed approach is evaluated using two AutoML forecasting frameworks, AutoGluon-TimeSeries and sktime, across four forecasting models and three preprocessing variants on six real-world stations. The data spans ten years of hourly measurements with rates of missing values up to 27%. Two types of experiments are performed, in which we assess: (i) the performance on the preprocessing task of imputing missing values and (ii) the performance on forecasting future values. Experimental results show that the hierarchical pipeline behaved better on six of seven evaluated metrics and reduced MASE by up to 69% for one of the models we experimented with (DeepAR) in stations with a high number of missing values. Most importantly, this work provides a new real-world dataset based on dissolved oxygen environmental data, which highlights the importance of practical issues, such as implausible values and ranges of missing values, and shows the performance gains that AutoML can achieve on this particular real-world task.},
+}
+
+@InProceedings{weitz26a,
+  title = {SNAC-Pack 2.0: Scaled-Out Surrogate Neural Architecture Codesign},
+  author = {Weitz, Jason and Demler, Dmitri and Hawks, Benjamin and Wang, Aaron and Tran, Nhan and Duarte, Javier},
+  pages = {541--556},
+  section = {ABCD Track},
+  abstract = {Neural architecture search (NAS) is a powerful approach for automating model design, but existing methods often optimize for accuracy alone or rely on proxy metrics such as bit operations (BOPs) that correlate poorly with hardware cost. This gap is particularly large for FPGA deployment, where cost is dominated by a multi-dimensional budget of lookup tables, DSPs, flip-flops, BRAM, and latency. We present the Surrogate Neural Architecture Codesign Package (SNAC-Pack), an open-source AutoML framework for hardware-aware neural architecture codesign and end-to-end FPGA deployment. SNAC-Pack runs a multi-objective global search with Optuna and NSGA-II, loading trials to a shared SQLite store that enables parallel workers across compute nodes. A hardware surrogate model outputs per-trial resource and latency estimates, avoiding the synthesis cost that would otherwise dominate the search loop. A local search stage then applies quantization-aware training (QAT) together with iterative magnitude pruning in a combined compression loop, after which the final model is synthesized to FPGA firmware via the hls4ml Python library. A YAML configuration and an optional agentic frontend let users run the pipeline on new datasets without modifying the framework. We demonstrate SNAC-Pack on jet classification at the Large Hadron Collider and superconducting qubit readout, discovering compact Pareto-optimal architectures that either match baseline task performance while reducing FPGA resource utilization or substantially reduce hardware utilization with only modest decreases in task performance. In the qubit readout case, SNAC-Pack also reduces the design space exploration process from months of manual fine-tuning to hours of automated search.},
+}
+
+@InProceedings{woznica26a,
+  title = {Equally Good, Yet Different: Benchmarking Rashomon sets in {AutoML} packages},
+  author = {Woźnica, Katarzyna and Rogalska, Katarzyna and Sieńko, Zuzanna and Cavus, Mustafa},
+  pages = {557--584},
+  section = {ABCD Track},
+  abstract = {The Rashomon effect describes the existence of multiple near-optimal models that achieve comparable performance while offering fundamentally different explanations. This creates a critical vulnerability in AutoML: x-hacking, the selective post-hoc choice of a model based on its explanation rather than predictive merit. No existing AutoML framework exposes this risk. We introduce ARSA ML, an open-source Python framework that quantifies Rashomon set structure and predictive multiplicity within AutoML pipelines. Using ARSA ML, we benchmark AutoGluon and H2O across 28 binary classification datasets, and conduct a post-hoc x-hacking analysis revealing a consistent structural asymmetry: AutoGluon produces larger, diverse sets with stable explanations, while H2O generates compact sets with markedly higher prediction divergence and explanation instability — making H2O users considerably more exposed to x-hacking. This gap persists across all evaluated metrics and epsilon thresholds, pointing to a fundamental difference in each framework's model-building strategy. ARSA ML is available at https://pypi.org/project/arsa-ml/.},
+}
+
+@InProceedings{krishnakumar26a,
+  title = {whittle: A Library for Sub-Network Extraction from Large Language Models},
+  author = {Krishnakumar, Arjun and Sukthanker, Rhea Sanjay and Mahadik, Hannan Javed and Kadlecová, Gabriela and Moroshan, Vladyslav and Carstensen, Timur and Hutter, Frank and Klein, Aaron},
+  pages = {585--629},
+  section = {ABCD Track},
+  abstract = {We introduce whittle, an open-source library for extracting structured sub-networks from pretrained model checkpoints, providing a principled approach to initializing small language models and to model compression. Among its components, whittle exposes a sub-network extraction API alongside pretraining and knowledge-distillation pipelines, and is designed so that the extraction primitive can be driven by external search procedures over arbitrary user-defined sub-network search spaces. Using  whittle, we identify sub-networks of Pythia-6.9B and Pythia-12B that match the validation perplexity of comparable Pythia baselines while requiring up to 5.16 and 1.26 fewer floating point operations at 10B and 100B tokens, respectively. We further demonstrate the generality of the extraction API on Qwen3-8B, where the same primitive supports three external search methods: random search, evolutionary search, and Bayesian optimization with the Tree-structured Parzen Estimator. We release the code of whittle at https://github.com/whittle-org/whittle, and the code for the experiments at https://github.com/whittle-org/whittle-paper .},
+}
+
+@InProceedings{aljoud26a,
+  title = {Tabular-DC-Bench: A Large-Scale Meta-Dataset for Hyperparameter Optimization in Deep Clustering},
+  author = {Aljoud, Mamdouh and Tavares, Gabriel Marques and Gilhuber, Sandra and Leiber, Collin and Seidl, Thomas},
+  pages = {630--649},
+  section = {ABCD Track},
+  abstract = {While Automated Machine Learning (AutoML) has made progress in supervised domains, deep clustering for tabular data has not gained comparable traction. This is largely due to the difficulty of hyperparameter optimization and model selection in the absence of ground-truth validation signals. We aim to address this gap by introducing Tabular-DC-Bench, a large-scale meta-dataset for deep clustering research on tabular data. We curated 100 tabular datasets across varying scales and evaluated five representative deep clustering algorithms using 75,000 configurations, executing each run five times to quantify stability. The resulting dataset contains 375,000 individual model evaluations, including ground-truth performance, internal metrics, and training loss curves. We demonstrate the utility of the dataset by analyzing the failure of common unsupervised validation proxies and by quantifying the performance gap between default and optimized configurations across different data regimes. The dataset and code are publicly available at https://zenodo.org/records/20195685 (dataset) and https://github.com/mamdouhJ/deep-clustering-bench (code).},
+}
+
+@InProceedings{zimmermann26a,
+  title = {NATS-Bench-MCU: A Tabular Hardware Benchmark for Neural Architecture Search on Microcontrollers},
+  author = {Zimmermann, Sebastian and Groh, René and Kist, Andreas M},
+  pages = {650--664},
+  section = {ABCD Track},
+  abstract = {Hardware-aware neural architecture search has gained a lot of attention in recent years. Existing tabular NAS benchmarks have enabled reproducible algorithm development at low computational cost, and hardware-aware extensions have added latency and energy measurements for several edge-class platforms. However, microcontroller-class devices remain largely absent from these resources, despite being among the most constrained and practically relevant deployment regimes for Edge AI.
+
+We present NATS-Bench-MCU, a tabular hardware benchmark that augments the NATS-Bench topology search space with measurements on a Nordic nRF5340 microcontroller. For each deployable architecture, we report flash and SRAM footprint, inference latency, current draw, and energy per inference, measured directly on physical hardware. In contrast to simulation- or proxy-based hardware costs, all reported on-device metrics are obtained from real deployments through a open-source quantization, firmware, and measurement pipeline.
+
+Across the full search space of 15,625 architectures, 14,279 architectures are successfully deployed and profiled, while 8.6% fail a flash-feasibility precheck. Our analysis shows that flash memory, rather than SRAM, is the dominant deployment constraint on this platform; mean power varies only weakly across architectures, making energy largely latency-driven. Fewer than 0.4% of deployed architectures lie on the accuracy--cost Pareto front for any dataset--cost combination. These findings indicate that the MCU environment is strongly Pareto-dominated, making uninformed architecture search highly inefficient.
+
+By releasing our data together with the deployment and analysis pipeline, NATS-Bench-MCU provides a transparent benchmark for evaluating hardware-aware NAS algorithms under genuine microcontroller constraints.},
+}
